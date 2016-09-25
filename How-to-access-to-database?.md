@@ -50,7 +50,8 @@ For more information on this, click [here](http://www.w3schools.com/php/php_mysq
 
 ## Putting PHP file onto server
 Our server is located at tzhongyan.com, and the port opened for sftp is 8443. The easiest way is to download [WinSCP](https://winscp.net/eng/download.php) and put your files within public_html.  
-The authentication is, once again, starred in slack board.  
+The authentication is, once again, being starred in slack board.  
+
 Or alternatively, we can use command line SFTP to achieve the same effect:
 
     sftp -P 8443 user@tzhongyan.com
