@@ -19,7 +19,7 @@ Since this is the ultimate goal we are going to do, making the sales reporting s
 2. The PHP file **MUST BE** on the server.
 
 ## PHP call and authentication
-In this project, I am using procedural MySQL to connect to the database.  
+In this project, I am using procedural MySQL to connect to the database, you guys can use objected-oriented approach, I think that shall work fine.  
 The code shall look something like this:
 
 	<?php
